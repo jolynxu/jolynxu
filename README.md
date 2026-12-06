@@ -16,6 +16,7 @@ currently in new york, ny
 ### Contact
 [xu.jolyn@columbia.edu](mailto:xu.jolyn@columbia.edu)
 
+
 ### kuma pics
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e15be8db-2568-4a26-aa3b-a327b35cbd22" width="250">
@@ -24,8 +25,9 @@ currently in new york, ny
   <img src="https://github.com/user-attachments/assets/134db98e-b450-44db-9f1c-40dbb6b1bf2d" width="300">
 </p>
 
+---
 
-
+philosophies: 饮水思源; 滴水穿石
 
 
 <!--
