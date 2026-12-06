@@ -16,6 +16,8 @@ i'm here to build & explore 🚀
   <img src="https://github.com/user-attachments/assets/16ac5a14-ca72-411a-a0ff-b09b54f0ca97" width="250">
 </p>
 
+![IMG_8159](https://github.com/user-attachments/assets/f0a2704d-0f51-4d93-8d9e-653e2aa955bd)
+
 
 <!--
 **jolynxu/jolynxu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
