@@ -1,5 +1,5 @@
 # hi! i'm jolyn 
-looking to build & explore 🚀
+🛰️🚀
 
 ## about me
 (she/her)
@@ -8,10 +8,6 @@ looking to build & explore 🚀
 from los angeles, ca
 <br>
 currently in new york, ny
-
-### Projects
-- **[BookMind](https://github.com/jolynxu/bookmind)**: pdf audio reader for lithum + cc readings
-- more...
 
 ### Contact
 [xu.jolyn@columbia.edu](mailto:xu.jolyn@columbia.edu)
