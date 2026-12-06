@@ -1,5 +1,5 @@
 # hi! i'm jolyn 
-🛰️🚀
+🚀
 
 ## about me
 (she/her)
