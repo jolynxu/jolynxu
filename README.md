@@ -1,6 +1,10 @@
 # hello, i'm jolyn
 i'm here to build & explore 🚀
 
+## about me
+from los angeles, ca
+currently in new york, ny
+
 ### Projects
 - **[BookMind](https://github.com/jolynxu/bookmind)**: pdf audio reader for lithum + cc readings
 - more...
