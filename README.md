@@ -3,6 +3,7 @@ i'm here to build & explore 🚀
 
 ## about me
 from los angeles, ca
+<br>
 currently in new york, ny
 
 ### Projects
