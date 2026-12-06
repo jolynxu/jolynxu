@@ -1,7 +1,9 @@
-# hello, i'm jolyn
-i'm here to build & explore 🚀
+# hi! i'm jolyn 
+looking to build & explore 🚀
 
 ## about me
+(she/her)
+<br>
 from los angeles, ca
 <br>
 currently in new york, ny
