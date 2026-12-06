@@ -12,6 +12,7 @@ i'm here to build & explore 🚀
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e15be8db-2568-4a26-aa3b-a327b35cbd22" width="250">
   <img src="https://github.com/user-attachments/assets/efe2546f-07b4-4946-8a98-728c7004cf3e" width="250">
+  <br>
   <img src="https://github.com/user-attachments/assets/134db98e-b450-44db-9f1c-40dbb6b1bf2d" width="300">
 </p>
 
