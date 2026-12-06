@@ -10,13 +10,13 @@ i'm here to build & explore 🚀
 
 ### kuma pics
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b41f5990-88ce-436e-a999-1c8ecc4fbf6e" width="250">
-  <img src="https://github.com/user-attachments/assets/42fd37c2-9c60-40ee-a32f-dbd7da0eff85" width="250">
-  <img src="https://github.com/user-attachments/assets/1099821d-8bd9-4603-92e1-62e3a84b2f80" width="250">
-  <img src="https://github.com/user-attachments/assets/16ac5a14-ca72-411a-a0ff-b09b54f0ca97" width="250">
+  <img src="https://github.com/user-attachments/assets/e15be8db-2568-4a26-aa3b-a327b35cbd22" width="250">
+  <img src="https://github.com/user-attachments/assets/efe2546f-07b4-4946-8a98-728c7004cf3e" width="250">
+  <img src="https://github.com/user-attachments/assets/134db98e-b450-44db-9f1c-40dbb6b1bf2d" width="300">
 </p>
 
-![IMG_8159](https://github.com/user-attachments/assets/f0a2704d-0f51-4d93-8d9e-653e2aa955bd)
+
+
 
 
 <!--
